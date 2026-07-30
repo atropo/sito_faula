@@ -28,18 +28,13 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@v4
 
-      - name: Setup Ruby
+      - name: Setup Ruby and install dependencies
         uses: ruby/setup-ruby@v1
         with:
           ruby-version: "2.7.8"
-
-      - name: Install dependencies
-        run: |
-          bundle config set --local path vendor/bundle
-          bundle config set --local deployment true
-          bundle install --jobs 4 --retry 3 --full-index
+          bundler-cache: true
 
       - name: Build
         run: bundle exec jekyll build --trace
