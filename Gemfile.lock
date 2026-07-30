@@ -43,7 +43,7 @@ GEM
     kramdown (2.3.1)
       rexml
     kramdown-parser-gfm (1.1.0)
-      kramdown (~> 2.3)
+      kramdown (~> 2.0)
     liquid (4.0.3)
     listen (3.5.0)
       rb-fsevent (~> 0.10, >= 0.10.3)
@@ -66,6 +66,9 @@ GEM
     unicode-display_width (1.7.0)
 
 PLATFORMS
+  x64-mingw32
+  x64-unknown
+  x86_64-linux
   x86_64-linux-musl
 
 DEPENDENCIES
