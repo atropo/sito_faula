@@ -24,12 +24,15 @@
 		{% endif %}
 	</ul>
 	<ul class="copyright">
-		<li>&copy;2024 {{ site.title }}</li>
+		<li>&copy;<span id="currentYear"></span> {{ site.title }}</li>
 		<li>via Della Faula, Ravosa di Povoletto (Udine)</li>
 		<li>
 			<a href="{{ "/assets/docs/safeguarding_policy.pdf" | relative_url }}">Safeguarding policy</a>
 		</li>
 	</ul>
+	<script>
+		document.getElementById('currentYear').textContent = new Date().getFullYear();
+	</script>
 </footer>
 
 </div>
